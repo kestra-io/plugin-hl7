@@ -1,7 +1,7 @@
-group: io.kestra.plugin.templates
-name: "template"
-title: "Template"
-description: "Plugin template for Kestra"
+group: io.kestra.plugin.hl7
+name: "hl7"
+title: "HL7"
+description: "HL7 v2 plugin for Kestra"
 body: ""
 videos: []
 createdBy: "Kestra Core Team"
